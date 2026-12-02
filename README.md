@@ -6,7 +6,7 @@
 
 🇬🇧 **English** | [🇹🇷 Türkçe](README.tr.md)
 
-[![Status](https://img.shields.io/badge/Source_Code-Private-1f2937?style=for-the-badge&logo=github)](https://github.com/MTEmr)
+[![Status](https://img.shields.io/badge/Source_Code-Private-1f2937?style=for-the-badge&logo=github)](https://github.com/MEmretoprak)
 [![Android](https://img.shields.io/badge/Android-Java_17-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/)
 [![Firebase](https://img.shields.io/badge/Firebase-Auth_%26_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
 [![OpenStreetMap](https://img.shields.io/badge/OSMDroid-OpenStreetMap-7EBC6F?style=for-the-badge&logo=openstreetmap&logoColor=white)](https://github.com/osmdroid/osmdroid)
@@ -117,4 +117,4 @@ flowchart LR
 
 ## Contact & Demo
 
-Interested in a technical walkthrough or demo? Feel free to connect via [GitHub (@MTEmr)](https://github.com/MTEmr).
+Interested in a technical walkthrough or demo? Feel free to connect via [GitHub (@MEmretoprak)](https://github.com/MEmretoprak).
